@@ -1,0 +1,175 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html {
+  font-size: 62.5%;
+}
+
+body {
+  padding: 20px;
+  display: grid;
+  place-items: center;
+  background: 
+  linear-gradient(to right, #BD888D, #CD4653);
+}
+
+main {
+  padding: 2vw;
+  background: 
+  radial-gradient(circle at 10% 15%, #e60023 60px 60px, transparent 60px),
+  radial-gradient(circle at 90% 20%, #16833b 0 100px, transparent 101px),
+  radial-gradient(circle at 80% 85%, #e60023 0 140px, transparent 141px),
+  radial-gradient(circle at 15% 90%, #16833b 0 110px, transparent 111px),
+  radial-gradient(circle at 50% 50%, #DFA4AA 0 10%, transparent 70%),
+  linear-gradient(
+    135deg,
+    red,
+    #ffe5e5,
+    red
+  );
+  height: fit-content;
+  width: 95%;
+  border: 2px solid black;
+  border-radius: 20px;
+}
+
+fieldset {
+  margin: 30px 0;
+  padding: 10px;
+}
+
+legend {
+  font-size: 2rem;
+  font-weight: bold;
+  text-align: center;
+  color: blue;
+}
+
+.details {
+  margin-bottom: 1.5rem;
+}
+
+.details > label {
+  font-size: 1.4rem;
+  display: block;
+  margin-bottom: 1rem;
+  font-weight: bold;
+}
+
+.details > input {
+  width: 95%;
+  border: none;
+  border-radius: 1.2rem;
+  padding: 7px 5px;
+  background: #EBC8CB;
+  color: azure;
+}
+
+.details > .rel {
+  font-size: 2rem;
+}
+
+.inner > label {
+  font-size: 1.5rem;
+  font-weight: bold;
+}
+
+header {
+  & h1 {
+    color: darkgreen;
+    font-size: 1.5rem;
+    font-weight: bold;
+    text-shadow: 0 0 8px white;
+  }
+  
+  & p {
+    color: white;
+    font-size: 2rem;
+    font-weight: bold;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    font-style: italic;
+    width: 70%;
+   
+  }
+}
+
+
+select {
+  border: none;
+}
+
+.note > label {
+  font-size: 1.5rem;
+  font-weight: bold;
+}
+
+.button {
+  margin: 3.5rem 0;
+  display: flex;
+  justify-content: center;
+  
+  & button {
+    width: 80%;
+    max-width: 400px;
+    padding: 6px 0;
+    border: none;
+    border-radius: 15px;
+    font-size: 2.1rem;
+    font-weight: bold;
+    background: 
+    linear-gradient(to right, #BE4D4D, #81C571);
+    isolation: isolate;
+    position: relative;
+    overflow: hidden;
+  }
+}
+
+button::before {
+  content: "";
+  position: absolute;
+  background: red;
+  opacity: 0;
+  inset: 0;
+  transition: opacity 0.6s ease-in-out;
+  z-index: -1;
+}
+button:active::before {
+  opacity: 1;
+}
+
+
+
+@media (min-width: 700px) {
+  .form {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 20px;
+    grid-template-rows: min-content;
+  }
+  
+  .button > button {
+    padding: 10px 0;
+    font-size: 3rem;
+    border-radius: 35px;
+    
+  }
+  
+  .note > label {
+    font-size: 2rem;
+  }
+}
+
+@media (min-width: 1000px) {
+  main {
+    width: 40dvw;
+  }
+}
+
+@media (width < 1000px) {
+  main {
+    width: 80dvw;
+  }
+}

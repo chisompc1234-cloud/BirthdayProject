@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title></title>
+  <link rel="stylesheet" href="index.css" title="my login css"/>
+</head>
+
+<body>
+  <main>
+    <header>
+      <h1>Christmas Project</h1>
+      <p>My 20th birthday project</p>
+    </header>
+    
+    <form>
+      <section class="form">
+      <fieldset>
+        <legend>Personal Information</legend>
+        <div class="details">
+          <label for="full-name">Full Name</label>
+          <input type="text" name="full-name" id="name" placeholder="Enter your name">
+        </div>
+        
+        <div class="details">
+          <label for="state">State of Origin</label>
+          <input type="text" name="state" id="state" placeholder="Enter state of origin">
+        </div>
+        
+        <div class="details">
+          <label for="lga">LGA</label>
+          <input type="text" name="lga" id="lga" placeholder="Enter your LGA">
+        </div>
+        
+        <div class="details">
+          <label for="residence">Residence</label>
+          <input type="text" name="residence" id="residence">
+        </div>
+        
+        <div class="details">
+          <label class="rel" for="relationship">What is your relationship status</label>
+          <div class="inner">
+            <input type="radio" name="relationship" id="single">
+            <label for="single">Single</label>
+          </div>
+          <div class="inner">
+            <input type="radio" name="relationship" id="married">
+            <label for="married">Married</label>
+          </div>
+          <div class="inner">
+            <input type="radio" name="relationship" id="divorced">
+            <label for="divorced">Divorced</label>
+          </div>
+          <div class="inner">
+            <input type="radio" name="relationship" id="none">
+            <label for="none">Rather not say</label>
+          </div>
+        </div>
+        <div class="details">
+          <label for="tribe">Tribe</label>
+          <input type="text" name="name" id="tribe" placeholder="Enter your tribe">
+        </div>
+        
+        <div class="details">
+          <label for="tel">Telephone Number</label>
+          <input type="tel" name="Telephone-number" id="tel">
+        </div>
+        
+        <div class="details">
+          <label for="postal-code">Postal Code</label>
+          <input type="number" name="postal code" id="postal-code">
+        </div>
+      </fieldset>
+      
+      <fieldset>
+        <legend>Preference and Choice</legend>
+        
+        <div class="details">
+          <label for="love-choice">Do you honestly wish Chisom a Happy Birthday?</label>
+          <select name="love-choice" id="love choice" required>
+            <option value="Yes">Yes</option>
+            <option value="No">No</option>
+            <option value="Can't really tell">Can't really tell</option>
+          </select>
+        </div>
+        
+        <div class="details">
+          <label for="wish">What do you wish him</label>
+          <input type="text" name="wish" id="wish" />
+        </div>
+      </fieldset>
+      </section>
+      
+      <div class="note">
+        <input type="checkbox" name="note" id="note" >  
+        <label for="note">
+          I have gone through the form and I'm sure of what i have filled in
+        </label>
+      </div>
+      <div class="button">
+        <button type="submit">Submit</button>
+      </div>
+    </form>
+  </main>
+</body>
+
+</html>
